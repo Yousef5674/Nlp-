@@ -1,0 +1,13 @@
+streamlit
+tensorflow
+transformers>=4.41
+accelerate
+torch
+numpy
+pandas
+scikit-learn
+nltk
+emoji
+contractions
+matplotlib
+seaborn
